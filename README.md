@@ -1,3 +1,0 @@
-SHADOW-SECURITY_CREATION
-![Logo](logo.png)
-
