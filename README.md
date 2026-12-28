@@ -1,3 +1,3 @@
-SHADOW-SECURITY_CREATION NASCE NEL 2025 DA UN'IDEA DI CREARE UN BEL SISTEMA OPERATIVO LINUX CHE POI SI È RIVELATO DIVENTARE UN PROGETTO INDIPENDENTE DAL KERNEL LINUX. SPERO VI POSSANO PIACERE LE MIE CREAZIONI. SE VOLETE DARMI UNA MANO CON I BUG ENTRATE NEL FILE HELP E MESSAGGIATE ALLA MAIL. 
+Shadow-Security_Creation nasce nel 2025 da un'idea di creare un bel sistema operativo Linux che poi si è rivelato diventare un progetto indipendente dal kernel Linux. Spero vi possano piacere le mie creazioni. Se volete darmi una mano con i bug entrate nel file HELP e messaggiate alla mail.
 
 ![Logo](logo.png)
