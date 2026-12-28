@@ -1,2 +1,1 @@
-# SHADOW-SECURITY_CREATION
-Organizzazione di creazione software
+SHADOW-SECURITY_CREATION
